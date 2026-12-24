@@ -179,10 +179,10 @@
 
   <section id="awal" class="motif">
     <span class="label r">The Wedding Of</span>
-    <h1 class="skrip" id="judul-nama" aria-label="Novi dan Ubaid"></h1>
+    <h1 class="skrip" id="judul-nama" aria-label="Aisyah dan Dzilan"></h1>
     <p class="r" style="--d:.4s;letter-spacing:.2em;font-size:.8rem;margin-top:.5rem">MINGGU · 24 Januari 2027</p>
     <div class="hero-foto r" style="--d:.6s">
-      <div class="berbingkai" style="height:100%"><div class="lengkung" style="height:100%"><img src="asset/11.jpg" alt="Novi dan Ubaid" onerror="this.remove()">Foto utama</div></div>
+      <div class="berbingkai" style="height:100%"><div class="lengkung" style="height:100%"><img src="asset/11.jpg" alt="Aisyah dan Dzilan" onerror="this.remove()">Foto utama</div></div>
     </div>
   </section>
 
@@ -196,13 +196,13 @@
   <section id="mempelai" class="gading" style="padding-top:0">
     <span class="label r">Mempelai</span>
     <div class="orang r">
-      <div class="berbingkai"><div class="lengkung"><img src="asset/5.jpeg" alt="Novi" onerror="this.remove()">Foto mempelai wanita</div></div>
+      <div class="berbingkai"><div class="lengkung"><img src="asset/5.jpeg" alt="Aisyah" onerror="this.remove()">Foto mempelai wanita</div></div>
       <h3>Aisyah Nur Khasanah</h3>
       <small>Putri dari<br>Bapak Dwi Purnomo &amp; Ibu Warsini</small>
     </div>
     <div class="amper r">&amp;</div>
     <div class="orang r">
-      <div class="berbingkai"><div class="lengkung"><img src="asset/44.png" alt="Ubaid" onerror="this.remove()">Foto mempelai pria</div></div>
+      <div class="berbingkai"><div class="lengkung"><img src="asset/44.png" alt="Dzilan" onerror="this.remove()">Foto mempelai pria</div></div>
       <h3>Ibrahim Dzilan Firdaus</h3>
       <small>Putra dari<br>Moch. Zainul Arifin &amp; Ibu Etty Nuswiaty</small>
     </div>
@@ -285,7 +285,7 @@
   if (tamu) $("nama-tamu").textContent = tamu;
 
   // Judul hero: huruf muncul satu per satu
-  $("judul-nama").innerHTML = [..."Novi & Ubaid"].map((c, i) => `<span style="--i:${i}">${c === " " ? "&nbsp;" : c === "&" ? "&amp;" : c}</span>`).join("");
+  $("judul-nama").innerHTML = [..."Aisyah & Dzilan"].map((c, i) => `<span style="--i:${i}">${c === " " ? "&nbsp;" : c === "&" ? "&amp;" : c}</span>`).join("");
 
   // Muncul saat di-scroll
   const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("ada"); io.unobserve(e.target); } }), { threshold: .15 });
@@ -404,7 +404,7 @@
   }
   hitung(); setInterval(hitung, 1000);
 
-  $("btn-kalender").href = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent("Pernikahan Novi & Ubaid") +
+  $("btn-kalender").href = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent("Pernikahan Aisyah & Dzilan") +
     "&dates=20261220T010000Z/20261220T070000Z&location=" + encodeURIComponent("Madiun, Jawa Timur");
 
   // Amplop digital
